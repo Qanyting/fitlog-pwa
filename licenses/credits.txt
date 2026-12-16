@@ -1,0 +1,35 @@
+FitLog 0.4.0
+
+本地推理
+ONNX Runtime Web 1.23.2, Microsoft Corporation
+https://github.com/microsoft/onnxruntime/tree/v1.23.2
+onnxruntime.txt, onnxruntime-third-party.txt
+
+U²-NetP, Xuebin Qin et al.
+https://github.com/xuebinqin/U-2-Net
+ONNX model distributed by rembg
+https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+apache.txt, rembg.txt
+
+PP-OCRv4 Chinese detection and recognition, PaddleOCR
+https://github.com/PaddlePaddle/PaddleOCR
+ONNX models and dictionary from rapidocr-onnxruntime 1.4.4
+https://pypi.org/project/rapidocr-onnxruntime/1.4.4/
+apache.txt
+
+MobileNet V2 Food-101, AlexKoff88
+https://huggingface.co/AlexKoff88/mobilenet_v2_food101
+apache.txt
+
+网页字体
+Nunito, The Nunito Project Authors
+https://github.com/googlefonts/nunito
+nunito-license.txt
+
+LXGW Marker Gothic, The LXGW Marker Gothic Project Authors
+https://github.com/lxgw/LxgwMarkerGothic
+marker-license.txt
+
+LXGW 975 Yuan SC 400W, LXGW
+https://github.com/lxgw/975Yuan
+yuan-license.txt

@@ -1,4 +1,4 @@
-FitLog 0.4.0
+FitLog 0.4.1
 
 本地推理
 ONNX Runtime Web 1.23.2, Microsoft Corporation
